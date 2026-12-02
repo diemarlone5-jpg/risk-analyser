@@ -22,6 +22,7 @@ Les employés reçoivent souvent des liens suspects par email ou messagerie. Cet
   - **Endpoint** : `https://www.virustotal.com/api/v3/urls`
   - **Method** : `POST` (soumission) & `GET` (rapport)
   - **Headers** : `x-apikey`
+  - 
 
 ## Installation Locale
 1. Cloner le projet :
