@@ -28,3 +28,4 @@ Les employés reçoivent souvent des liens suspects par email ou messagerie. Cet
    ```bash
    git clone [https://github.com/votre-user/url-risk-analyzer.git](https://github.com/votre-user/url-risk-analyzer.git)
    cd url-risk-analyzer
+2
